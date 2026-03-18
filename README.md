@@ -1,63 +1,135 @@
-# 🔢 Contador com React + Redux (Flux)
+# ⚛️ Projeto React com Vite
 
-Aplicação de contador desenvolvida com **React**, utilizando **Redux Toolkit** para gerenciamento de estado global seguindo o padrão **Flux**.
+Este projeto é uma aplicação simples criada com **React** utilizando o **Vite**, com o objetivo de demonstrar o funcionamento básico de componentes, estado (`useState`) e interação com o usuário.
 
 ---
 
 ## 🚀 Funcionalidades
 
-* ➕ Incrementar valor
-* ➖ Decrementar valor
-* 🔄 Resetar contador
+* 🔢 Contador interativo
+* ⚡ Atualização em tempo real (Hot Module Replacement - HMR)
+* 🖼️ Uso de imagens (React, Vite e imagem personalizada)
+* 🌐 Links para documentação oficial
 
 ---
 
-## 🧠 Conceitos Aplicados
+## 🛠️ Tecnologias utilizadas
 
-* React (componentes e hooks)
-* Redux Toolkit (Flux Pattern)
-* Estado global com `store`
-* `useSelector` e `dispatch`
-
----
-
-## 🖥️ Interface
-
-* Layout centralizado
-* Interface simples e funcional
-* Atualização dinâmica do contador
+* ⚛️ React
+* ⚡ Vite
+* 🟨 JavaScript (ES6+)
+* 🎨 CSS
 
 ---
 
-## ⚙️ Tecnologias
+## 📸 Interface do projeto
 
-* React
-* Redux Toolkit
-* React-Redux
-* Vite
+A aplicação possui:
+
+* Uma seção principal com imagens (React, Vite e uma imagem base)
+* Um título "Get started"
+* Um botão contador que aumenta o valor ao clicar
+* Seções com links para documentação e redes sociais
 
 ---
 
-## ▶️ Como executar
+## 🧠 Como funciona o contador
 
-```bash
-npm install
-npm run dev
+O contador é controlado pelo hook `useState`:
+
+```jsx
+const [count, setCount] = useState(0);
+```
+
+Ao clicar no botão:
+
+```jsx
+onClick={() => setCount((count) => count + 1)}
+```
+
+O valor é incrementado automaticamente.
+
+---
+
+## 📂 Estrutura do projeto
+
+```
+src/
+ ├── assets/
+ │   ├── react.svg
+ │   ├── vite.svg
+ │   └── hero.png
+ ├── App.jsx
+ ├── App.css
+ └── main.jsx
 ```
 
 ---
 
-## 💬 Funcionamento (Flux)
+## ▶️ Como executar o projeto
 
-A aplicação segue o padrão Flux:
+1. Clone o repositório:
 
-1. Usuário clica no botão
-2. Uma action é disparada (`dispatch`)
-3. O reducer atualiza o estado global
-4. A interface é atualizada automaticamente
+```
+git clone https://github.com/seu-usuario/seu-repositorio.git
+```
+
+2. Acesse a pasta:
+
+```
+cd seu-repositorio
+```
+
+3. Instale as dependências:
+
+```
+npm install
+```
+
+4. Execute o projeto:
+
+```
+npm run dev
+```
+
+5. Abra no navegador:
+
+```
+http://localhost:5173/
+```
+
+---
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido para praticar:
+
+* Criação de projetos com Vite
+* Uso do React e hooks (`useState`)
+* Manipulação de eventos
+* Estrutura de componentes
+* Importação de imagens no React
+
+---
+
+## 💡 Melhorias futuras
+
+* 🎨 Melhorar o design com Tailwind CSS
+* ➕ Adicionar mais interações
+* 📱 Tornar responsivo
+* 🔢 Criar novos componentes
 
 ---
 
 ## 👩‍💻 Autora
 
-Jane
+Jane Guimarães
+Estudante de Desenvolvimento Web 🚀
+
+---
+
+## 📌 Observação
+
+Este projeto é ideal para iniciantes que estão começando no React e desejam entender como funciona um contador interativo com Vite.
+
+---
